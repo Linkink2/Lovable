@@ -444,8 +444,8 @@ function headerMarkup() {
       <a class="nav-button" href="creators.html"><span aria-hidden="true">✦</span><span class="nav-label">Creators</span></a>
       <a class="nav-button" href="products.html"><span aria-hidden="true">▤</span><span class="nav-label">Products</span></a>
       <a class="nav-button" href="explore.html"><span aria-hidden="true">◉</span><span class="nav-label">Explore</span></a>
-      <a class="nav-button app-link" href="/editor/editor.html"><span aria-hidden="true">✎</span><span class="nav-label">Editor</span></a>
-      <a class="nav-button app-link" href="/studio/studio.html"><span aria-hidden="true">▣</span><span class="nav-label">Studio</span></a></nav>
+      <a class="nav-button app-link" href="editor/editor.html"><span aria-hidden="true">✎</span><span class="nav-label">Editor</span></a>
+      <a class="nav-button app-link" href="studio/studio.html"><span aria-hidden="true">▣</span><span class="nav-label">Studio</span></a></nav>
     <div class="search-wrap"><form class="site-search" id="site-search" role="search"><span aria-hidden="true">⌕</span><input type="search" name="q" placeholder="Search products and creators" aria-label="Search products and creators" autocomplete="off"></form><div class="search-suggestions" id="search-suggestions" hidden></div></div>
     <div class="account-nav"><a class="nav-button icon-only" href="dashboard.html" aria-label="Seller dashboard">▣</a><a class="nav-button icon-only" href="profile.html" aria-label="Your profile">♙</a></div>
   </div></header>`;
@@ -454,7 +454,7 @@ function headerMarkup() {
 function footerMarkup() {
   return `<footer class="site-footer"><div class="footer-inner">
     <div><strong>Maker Row</strong><a href="about.html">About</a><a href="creators.html">Creators</a></div>
-    <div><strong>Creative tools</strong><a href="/editor/editor.html">Image &amp; video editor</a><a href="/studio/studio.html">Studio</a></div>
+    <div><strong>Creative tools</strong><a href="editor/editor.html">Image &amp; video editor</a><a href="studio/studio.html">Studio</a></div>
     <div><strong>Support</strong><a href="help.html">Help &amp; Support</a><a href="dashboard.html">Sell on Maker Row</a></div>
     <div><strong>Legal</strong><a href="terms.html">Terms &amp; Privacy</a></div>
   </div></footer>`;
